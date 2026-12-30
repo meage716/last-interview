@@ -1,0 +1,337 @@
+{
+  "room": {
+    "src": "room.png",
+    "win": [
+      48,
+      89,
+      264,
+      207
+    ]
+  },
+  "portraits": {
+    "101": {
+      "src": "p_101.png"
+    },
+    "102": {
+      "src": "p_102.png"
+    },
+    "108": {
+      "src": "p_108.png"
+    },
+    "110": {
+      "src": "p_110.png"
+    },
+    "113": {
+      "src": "p_113.png"
+    },
+    "117": {
+      "src": "p_117.png"
+    },
+    "118": {
+      "src": "p_118.png"
+    },
+    "121": {
+      "src": "p_121.png"
+    },
+    "122": {
+      "src": "p_122.png"
+    },
+    "126": {
+      "src": "p_126.png"
+    },
+    "130": {
+      "src": "p_130.png"
+    },
+    "143": {
+      "src": "p_143.png"
+    },
+    "160": {
+      "src": "p_160.png"
+    },
+    "207": {
+      "src": "p_207.png"
+    },
+    "220": {
+      "src": "p_220.png"
+    },
+    "256": {
+      "src": "p_256.png"
+    },
+    "314": {
+      "src": "p_314.png"
+    },
+    "365": {
+      "src": "p_365.png"
+    },
+    "400": {
+      "src": "p_400.png"
+    },
+    "404": {
+      "src": "p_404.png"
+    },
+    "451": {
+      "src": "p_451.png"
+    },
+    "512": {
+      "src": "p_512.png"
+    },
+    "700": {
+      "src": "p_700.png"
+    },
+    "770": {
+      "src": "p_770.png"
+    },
+    "853": {
+      "src": "p_853.png"
+    },
+    "888": {
+      "src": "p_888.png"
+    },
+    "909": {
+      "src": "p_909.png"
+    },
+    "027": {
+      "src": "p_027.png"
+    },
+    "014": {
+      "src": "p_014.png"
+    },
+    "038": {
+      "src": "p_038.png"
+    },
+    "052": {
+      "src": "p_052.png"
+    },
+    "071": {
+      "src": "p_071.png"
+    },
+    "019": {
+      "src": "p_019.png"
+    },
+    "058": {
+      "src": "p_058.png"
+    },
+    "066": {
+      "src": "p_066.png"
+    },
+    "077": {
+      "src": "p_077.png"
+    },
+    "088": {
+      "src": "p_088.png"
+    },
+    "091": {
+      "src": "p_091.png"
+    },
+    "033": {
+      "src": "p_033.png"
+    },
+    "046": {
+      "src": "p_046.png"
+    },
+    "063": {
+      "src": "p_063.png"
+    },
+    "081": {
+      "src": "p_081.png"
+    },
+    "085": {
+      "src": "p_085.png"
+    },
+    "094": {
+      "src": "p_094.png"
+    },
+    "009": {
+      "src": "p_009.png"
+    },
+    "040": {
+      "src": "p_040.png"
+    },
+    "001": {
+      "src": "p_001.png"
+    },
+    "064": {
+      "src": "p_064.png"
+    },
+    "055": {
+      "src": "p_055.png"
+    },
+    "013": {
+      "src": "p_013.png"
+    },
+    "036": {
+      "src": "p_036.png"
+    },
+    "099": {
+      "src": "p_099.png"
+    },
+    "035": {
+      "src": "p_035.png"
+    },
+    "076": {
+      "src": "p_076.png"
+    },
+    "042": {
+      "src": "p_042.png"
+    },
+    "010": {
+      "src": "p_010.png"
+    },
+    "011": {
+      "src": "p_011.png"
+    },
+    "024": {
+      "src": "p_024.png"
+    }
+  },
+  "buildings": {
+    "lab": {
+      "src": "b_lab.png"
+    },
+    "hospital": {
+      "src": "b_hospital.png"
+    },
+    "university": {
+      "src": "b_university.png"
+    },
+    "theater": {
+      "src": "b_theater.png"
+    },
+    "factory": {
+      "src": "b_factory.png"
+    },
+    "greenhouse": {
+      "src": "b_greenhouse.png"
+    },
+    "house": {
+      "src": "b_house.png"
+    },
+    "block": {
+      "src": "b_block.png"
+    },
+    "luxury": {
+      "src": "b_luxury.png"
+    },
+    "slum": {
+      "src": "b_slum.png"
+    },
+    "admin": {
+      "src": "b_admin.png"
+    },
+    "watchtower": {
+      "src": "b_watchtower.png"
+    },
+    "robothub": {
+      "src": "b_robothub.png"
+    },
+    "monument": {
+      "src": "b_monument.png"
+    }
+  },
+  "land": {
+    "clean": {
+      "src": "land_clean.png"
+    },
+    "dirty": {
+      "src": "land_dirty.png"
+    }
+  },
+  "scenes": {
+    "hall_renaissance": {
+      "src": "hall_renaissance.png"
+    },
+    "street_renaissance": {
+      "src": "street_renaissance.png"
+    },
+    "hall_silent": {
+      "src": "hall_silent.png"
+    },
+    "street_silent": {
+      "src": "street_silent.png"
+    },
+    "hall_industrial": {
+      "src": "hall_industrial.png"
+    },
+    "street_industrial": {
+      "src": "street_industrial.png"
+    },
+    "hall_garden": {
+      "src": "hall_garden.png"
+    },
+    "street_garden": {
+      "src": "street_garden.png"
+    },
+    "hall_cage": {
+      "src": "hall_cage.png"
+    },
+    "street_cage": {
+      "src": "street_cage.png"
+    },
+    "hall_free": {
+      "src": "hall_free.png"
+    },
+    "street_free": {
+      "src": "street_free.png"
+    },
+    "hall_collapse": {
+      "src": "hall_collapse.png"
+    },
+    "street_collapse": {
+      "src": "street_collapse.png"
+    },
+    "hall_machine": {
+      "src": "hall_machine.png"
+    },
+    "street_machine": {
+      "src": "street_machine.png"
+    },
+    "hall_dawn": {
+      "src": "hall_dawn.png"
+    },
+    "street_dawn": {
+      "src": "street_dawn.png"
+    },
+    "hall_launch": {
+      "src": "hall_launch.png"
+    },
+    "street_launch": {
+      "src": "street_launch.png"
+    },
+    "hall_earth": {
+      "src": "hall_earth.png"
+    },
+    "street_earth": {
+      "src": "street_earth.png"
+    },
+    "hall_cats": {
+      "src": "hall_cats.png"
+    },
+    "street_cats": {
+      "src": "street_cats.png"
+    },
+    "hall_commons": {
+      "src": "hall_commons.png"
+    },
+    "street_commons": {
+      "src": "street_commons.png"
+    },
+    "hall_problem": {
+      "src": "hall_problem.png"
+    },
+    "street_problem": {
+      "src": "street_problem.png"
+    },
+    "hall_utopia": {
+      "src": "hall_utopia.png"
+    },
+    "street_utopia": {
+      "src": "street_utopia.png"
+    },
+    "archive": {
+      "src": "archive.png"
+    },
+    "book_table": {
+      "src": "book_table.png"
+    }
+  }
+}
