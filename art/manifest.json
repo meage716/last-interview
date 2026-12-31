@@ -2,10 +2,10 @@
   "room": {
     "src": "room.png",
     "win": [
-      48,
-      89,
-      264,
-      207
+      46,
+      62,
+      268,
+      230
     ]
   },
   "portraits": {
@@ -39,6 +39,9 @@
     "126": {
       "src": "p_126.png"
     },
+    "127": {
+      "src": "p_127_v2.png"
+    },
     "130": {
       "src": "p_130.png"
     },
@@ -46,7 +49,7 @@
       "src": "p_143.png"
     },
     "160": {
-      "src": "p_160.png"
+      "src": "p_160_v2.png"
     },
     "207": {
       "src": "p_207.png"
@@ -56,6 +59,9 @@
     },
     "256": {
       "src": "p_256.png"
+    },
+    "300": {
+      "src": "p_300_v2.png"
     },
     "314": {
       "src": "p_314.png"
@@ -182,20 +188,104 @@
     },
     "024": {
       "src": "p_024.png"
+    },
+    "118_yes": {
+      "src": "p_118_yes.png"
+    },
+    "118_no": {
+      "src": "p_118_no.png"
+    },
+    "126_yes": {
+      "src": "p_126_yes.png"
+    },
+    "126_no": {
+      "src": "p_126_no.png"
+    },
+    "058_yes": {
+      "src": "p_058_yes.png"
+    },
+    "058_no": {
+      "src": "p_058_no.png"
+    },
+    "130_yes": {
+      "src": "p_130_yes.png"
+    },
+    "130_no": {
+      "src": "p_130_no.png"
+    },
+    "019_yes": {
+      "src": "p_019_yes.png"
+    },
+    "019_no": {
+      "src": "p_019_no.png"
+    },
+    "036_yes": {
+      "src": "p_036_yes.png"
+    },
+    "036_no": {
+      "src": "p_036_no.png"
+    },
+    "853_yes": {
+      "src": "p_853_yes.png"
+    },
+    "853_no": {
+      "src": "p_853_no.png"
+    },
+    "770_yes": {
+      "src": "p_770_yes.png"
+    },
+    "770_no": {
+      "src": "p_770_no.png"
+    },
+    "009_yes": {
+      "src": "p_009_yes.png"
+    },
+    "009_no": {
+      "src": "p_009_no.png"
+    },
+    "102_yes": {
+      "src": "p_102_yes.png"
+    },
+    "102_no": {
+      "src": "p_102_no.png"
+    },
+    "700_yes": {
+      "src": "p_700_yes.png"
+    },
+    "700_no": {
+      "src": "p_700_no.png"
+    },
+    "909_yes": {
+      "src": "p_909_yes.png"
+    },
+    "909_no": {
+      "src": "p_909_no.png"
+    },
+    "300_yes": {
+      "src": "p_300_yes.png"
+    },
+    "300_no": {
+      "src": "p_300_no.png"
+    },
+    "127_yes": {
+      "src": "p_127_yes.png"
+    },
+    "127_no": {
+      "src": "p_127_no.png"
     }
   },
   "buildings": {
     "lab": {
-      "src": "b_lab.png"
+      "src": "b_lab_v2.png"
     },
     "hospital": {
       "src": "b_hospital.png"
     },
     "university": {
-      "src": "b_university.png"
+      "src": "b_university_v2.png"
     },
     "theater": {
-      "src": "b_theater.png"
+      "src": "b_theater_v2.png"
     },
     "factory": {
       "src": "b_factory.png"
@@ -259,22 +349,22 @@
       "src": "hall_garden.png"
     },
     "street_garden": {
-      "src": "street_garden.png"
+      "src": "street_garden_v2.png"
     },
     "hall_cage": {
       "src": "hall_cage.png"
     },
     "street_cage": {
-      "src": "street_cage.png"
+      "src": "street_cage_v2.png"
     },
     "hall_free": {
-      "src": "hall_free.png"
+      "src": "hall_free_v2.png"
     },
     "street_free": {
-      "src": "street_free.png"
+      "src": "street_free_v2.png"
     },
     "hall_collapse": {
-      "src": "hall_collapse.png"
+      "src": "hall_collapse_v2.png"
     },
     "street_collapse": {
       "src": "street_collapse.png"
@@ -283,19 +373,19 @@
       "src": "hall_machine.png"
     },
     "street_machine": {
-      "src": "street_machine.png"
+      "src": "street_machine_v2.png"
     },
     "hall_dawn": {
       "src": "hall_dawn.png"
     },
     "street_dawn": {
-      "src": "street_dawn.png"
+      "src": "street_dawn_v2.png"
     },
     "hall_launch": {
       "src": "hall_launch.png"
     },
     "street_launch": {
-      "src": "street_launch.png"
+      "src": "street_launch_v2.png"
     },
     "hall_earth": {
       "src": "hall_earth.png"
@@ -307,31 +397,328 @@
       "src": "hall_cats.png"
     },
     "street_cats": {
-      "src": "street_cats.png"
+      "src": "street_cats_v2.png"
     },
     "hall_commons": {
-      "src": "hall_commons.png"
+      "src": "hall_commons_v2.png"
     },
     "street_commons": {
-      "src": "street_commons.png"
+      "src": "street_commons_v2.png"
     },
     "hall_problem": {
-      "src": "hall_problem.png"
+      "src": "hall_problem_v2.png"
     },
     "street_problem": {
-      "src": "street_problem.png"
+      "src": "street_problem_v2.png"
     },
     "hall_utopia": {
       "src": "hall_utopia.png"
     },
     "street_utopia": {
-      "src": "street_utopia.png"
+      "src": "street_utopia_v2.png"
     },
     "archive": {
       "src": "archive.png"
     },
     "book_table": {
       "src": "book_table.png"
+    },
+    "life_collapse": {
+      "src": "life_collapse.png"
+    },
+    "life_machine": {
+      "src": "life_machine.png"
+    },
+    "life_cage": {
+      "src": "life_cage.png"
+    },
+    "life_silent": {
+      "src": "life_silent.png"
+    },
+    "life_renaissance": {
+      "src": "life_renaissance.png"
+    },
+    "life_industrial": {
+      "src": "life_industrial.png"
+    },
+    "life_free": {
+      "src": "life_free.png"
+    },
+    "life_garden": {
+      "src": "life_garden.png"
+    },
+    "life_dawn": {
+      "src": "life_dawn.png"
+    },
+    "life_commons": {
+      "src": "life_commons.png"
+    },
+    "life_problem": {
+      "src": "life_problem.png"
+    },
+    "life_utopia": {
+      "src": "life_utopia.png"
+    },
+    "life_launch": {
+      "src": "life_launch.png"
+    },
+    "life_earth": {
+      "src": "life_earth.png"
+    },
+    "life_cats": {
+      "src": "life_cats.png"
+    },
+    "letter_desk": {
+      "src": "letter_desk.png"
+    },
+    "launch_pad": {
+      "src": "launch_pad.png"
+    },
+    "launch_ship": {
+      "src": "launch_ship.png"
+    },
+    "me_promoted": {
+      "src": "me_promoted.png"
+    },
+    "me_dismissed": {
+      "src": "me_dismissed.png"
+    },
+    "me_investigated": {
+      "src": "me_investigated.png"
+    },
+    "me_forgotten": {
+      "src": "me_forgotten.png"
+    },
+    "me_auto": {
+      "src": "me_auto.png"
+    },
+    "me_acc0": {
+      "src": "me_acc0.png"
+    },
+    "me_rej0": {
+      "src": "me_rej0.png"
+    },
+    "type_host": {
+      "src": "type_host.png"
+    },
+    "type_lookout": {
+      "src": "type_lookout_v2.png"
+    },
+    "type_neighbour": {
+      "src": "type_neighbour.png"
+    },
+    "type_coach": {
+      "src": "type_coach.png"
+    },
+    "type_spark": {
+      "src": "type_spark.png"
+    },
+    "type_chess": {
+      "src": "type_chess.png"
+    },
+    "type_rebel": {
+      "src": "type_rebel.png"
+    },
+    "type_righthand": {
+      "src": "type_righthand.png"
+    },
+    "type_explorer": {
+      "src": "type_explorer.png"
+    },
+    "type_builder": {
+      "src": "type_builder.png"
+    },
+    "type_riddle": {
+      "src": "type_riddle.png"
+    },
+    "hall_morning": {
+      "src": "hall_morning.png"
+    },
+    "hall_noon": {
+      "src": "hall_noon.png"
+    },
+    "hall_evening": {
+      "src": "hall_evening.png"
+    },
+    "end_collapse": {
+      "src": "end_collapse.png"
+    },
+    "end_machine": {
+      "src": "end_machine.png"
+    },
+    "end_cage": {
+      "src": "end_cage.png"
+    },
+    "end_silent": {
+      "src": "end_silent.png"
+    },
+    "end_renaissance": {
+      "src": "end_renaissance.png"
+    },
+    "end_industrial": {
+      "src": "end_industrial.png"
+    },
+    "end_free": {
+      "src": "end_free.png"
+    },
+    "end_garden": {
+      "src": "end_garden.png"
+    },
+    "end_dawn": {
+      "src": "end_dawn.png"
+    },
+    "end_commons": {
+      "src": "end_commons.png"
+    },
+    "end_problem": {
+      "src": "end_problem.png"
+    },
+    "end_utopia": {
+      "src": "end_utopia.png"
+    },
+    "end_launch": {
+      "src": "end_launch.png"
+    },
+    "end_earth": {
+      "src": "end_earth.png"
+    },
+    "end_cats": {
+      "src": "end_cats.png"
+    },
+    "type_firefighter": {
+      "src": "type_firefighter.png"
+    },
+    "type_surgeon": {
+      "src": "type_surgeon.png"
+    },
+    "type_keeper": {
+      "src": "type_keeper.png"
+    },
+    "type_courier": {
+      "src": "type_courier.png"
+    },
+    "type_storm": {
+      "src": "type_storm.png"
+    },
+    "type_comet": {
+      "src": "type_comet.png"
+    },
+    "type_driver": {
+      "src": "type_driver.png"
+    },
+    "type_letter": {
+      "src": "type_letter.png"
+    },
+    "type_detective": {
+      "src": "type_detective.png"
+    },
+    "type_stargazer": {
+      "src": "type_stargazer.png"
+    },
+    "type_oak": {
+      "src": "type_oak.png"
+    },
+    "type_librarian": {
+      "src": "type_librarian.png"
+    },
+    "type_watchmaker": {
+      "src": "type_watchmaker.png"
+    },
+    "type_pirate": {
+      "src": "type_pirate.png"
+    },
+    "type_cat": {
+      "src": "type_cat.png"
+    },
+    "type_smuggler": {
+      "src": "type_smuggler.png"
+    },
+    "type_referee": {
+      "src": "type_referee.png"
+    },
+    "type_inventor": {
+      "src": "type_inventor.png"
+    },
+    "type_storyteller": {
+      "src": "type_storyteller.png"
+    },
+    "type_lighthouse": {
+      "src": "type_lighthouse.png"
+    },
+    "type_collector": {
+      "src": "type_collector.png"
+    },
+    "type_cook": {
+      "src": "type_cook.png"
+    },
+    "type_gardener": {
+      "src": "type_gardener.png"
+    },
+    "type_scout": {
+      "src": "type_scout.png"
+    },
+    "type_captain": {
+      "src": "type_captain.png"
+    },
+    "type_acrobat": {
+      "src": "type_acrobat.png"
+    },
+    "type_scales": {
+      "src": "type_scales.png"
+    },
+    "type_coin": {
+      "src": "type_coin.png"
+    },
+    "type_ghost": {
+      "src": "type_ghost.png"
+    },
+    "launch_space": {
+      "src": "launch_space.png"
+    },
+    "tale_eleventh": {
+      "src": "tale_eleventh.png"
+    },
+    "tale_book": {
+      "src": "tale_book.png"
+    },
+    "tale_little": {
+      "src": "tale_little.png"
+    },
+    "tale_tenoff": {
+      "src": "tale_tenoff.png"
+    },
+    "tale_cinema": {
+      "src": "tale_cinema.png"
+    },
+    "tale_letter": {
+      "src": "tale_letter.png"
+    },
+    "tale_birthday": {
+      "src": "tale_birthday.png"
+    },
+    "tale_shoes": {
+      "src": "tale_shoes.png"
+    },
+    "makers_ren": {
+      "src": "makers_ren.png"
+    },
+    "makers_mag": {
+      "src": "makers_mag.png"
+    },
+    "makers_backs": {
+      "src": "makers_backs.png"
+    },
+    "makers_five": {
+      "src": "makers_five.png"
+    },
+    "makers_night": {
+      "src": "makers_night.png"
+    },
+    "makers_dawn": {
+      "src": "makers_dawn.png"
+    },
+    "tale_makers": {
+      "src": "tale_makers.png"
     }
   }
 }
